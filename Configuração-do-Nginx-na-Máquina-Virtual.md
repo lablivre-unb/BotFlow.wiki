@@ -4,14 +4,17 @@ A primeira coisa a ser feita é criar os diretórios que serão utilizados
 
 `` mkdir data``
 
+`` cd data ``
+
 `` mkdir nginx ``
 
 #### 1.2  Criando subdomínio no Gandi.net
 
 Acesse ``https://www.gandi.net/en``
 
-- Crie o domínio utilizando o IP externo
-``
+- Crie o domínio, na seção de _domain_, utilizando o IP externo da máquina
+
+
 
 #### 1.3  Criação do arquivo de configuração do Nginx
 Em seguida crie o arquivo de configuração do nginx dentro do diretório ``/nginx/data/nginx``
@@ -91,9 +94,18 @@ Execute o script para gerar o certificado
 
 ``./init-letsencrypt.sh``
 
-Para verificar  informações sobre registros de DNS de um determinado domínio, host ou IP utilize o comando abaixo
+Para verificar  informações sobre registros de DNS de um determinado domínio, host ou IP utilize o comando abaixo, trocando pelo seu domínio
 
-``nslookup botflow.lappis.rocks``
+``nslookup example.org``
+O resultado deve ser algo desse tipo
+```sh
+Server:		0.0.0.0
+Address:	0.0.0.0#53
+
+Non-authoritative answer:
+Name:	example.org
+Address: 192.168.0.0 ```
+
 
 ### 4.0 Executando Projeto
 Execute o projeto por meio do comando
