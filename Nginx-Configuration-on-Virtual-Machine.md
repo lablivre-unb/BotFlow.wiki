@@ -1,7 +1,7 @@
 ### 1. Create NGINX configuration file
 #### 1.1 Create directories
 
-The first thing to be done is to create the directories that will be used.
+Create the directories that will be used.
 
 `` mkdir data``
 
@@ -17,7 +17,7 @@ Access ``https://www.gandi.net/en``
 
 #### 1.3 Create the NGINX configuration file
 
-Create the file inside the ``/nginx/data/nginx`` path and change from example.org to your domain, put your server's IP/port and change from projectname to the name of your project.
+Create the file at ``/nginx/data/nginx`` then replace the placeholder values. Replace *projectname* with the name of your project. Change the server name from *example.org* to your own domain, using your server's IP/port.
 
 ```
 upstream projectname {
@@ -50,7 +50,7 @@ server {
 
 ### 2.0 NGINX's docker-compose configuration
 
-First you should create the ``docker-compose.yml`` file on the ``~/nginx`` directory.
+Create the ``docker-compose.yml`` file on the ``~/nginx`` directory.
 
 Then add the following configurations to the file.
 
@@ -80,14 +80,14 @@ services:
 #### 3.1 Create the certificate generation file
 
 Create a new file called ``init-letsencrypt.sh``on the ``~/nginx`` path.
-Add on the new file the content bellow for certificate generation.
+Add the content bellow to the new file for certificate generation.
 [Link to access the script to be added](https://raw.githubusercontent.com/arthurbdiniz/docker-letsencrypt-nginx/master/init-letsencrypt.sh)
 
-Change the domain to the domain created on Gandi.
+Change the domain to the domain created on Gandi.net.
 
 #### 3.2 Generate Certificate
 
-Run the command to make the created file executable.
+Set the file as executable, with:
 
 ``chmod a+x init-letsencrypt.sh``
 
@@ -95,7 +95,7 @@ Run the script to generate the certificate.
 
 ``./init-letsencrypt.sh``
 
-To verify information on one domain's, host's or IP's DNS registration run the command bellow, changing to your domain.
+To verify registration info about a domain, host or IP DNS, run the command bellow. Use your domain info.
 
 ``nslookup example.org``
 
