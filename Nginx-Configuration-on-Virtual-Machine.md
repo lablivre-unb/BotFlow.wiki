@@ -1,3 +1,5 @@
+This document is also available in [Portuguese](https://github.com/lappis-unb/BotFlow/wiki/Configura%C3%A7%C3%A3o-do-Nginx-na-M%C3%A1quina-Virtual)
+
 ### 1. Create NGINX configuration file
 #### 1.1 Create directories
 
