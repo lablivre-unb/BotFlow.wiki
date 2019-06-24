@@ -1,3 +1,5 @@
+Este documento também está disponível em [Inglês](https://github.com/lappis-unb/BotFlow/wiki/Nginx-Configuration-on-Virtual-Machine)
+
 ### 1. Criação do Arquivo de configuração do Nginx
 #### 1.1 Criação dos diretórios
 A primeira coisa a ser feita é criar os diretórios que serão utilizados
